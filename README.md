@@ -37,7 +37,7 @@ The application is built with a modern, decoupled architecture:
 ## 🎬 Application Demo
 
 <video width="640" height="360" controls>
-  <source src="./media/demo.mp4" type="video/mp4">
+  <source src="https://github.com/Mruruc/Currency-Exchange-Application/blob/master/media/demo.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>
 
