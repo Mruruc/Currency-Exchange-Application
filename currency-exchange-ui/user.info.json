@@ -1,0 +1,10 @@
+{
+  "email": "john_doe@gmail.com",
+  "email_verified": false,
+  "family_name": "Doe",
+  "given_name": "John",
+  "locale": "en",
+  "name": "John Doe",
+  "preferred_username": "john_doe@gmail.com",
+  "sub": "85f9094e-532c-454a-a0ac-b3e2e2c0c2c9"
+}
